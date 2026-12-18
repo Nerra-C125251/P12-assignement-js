@@ -216,6 +216,10 @@ h3 {
 
 .button-primary:hover { background: var(--primary-dark); }
 
+.colorfavbtn{
+  color: red;
+}
+
 /* Cartes produits */
 .products { gap: var(--space); }
 
